@@ -9,7 +9,7 @@ A lightweight static website (plain HTML + CSS). No Jekyll, build step, or depen
 | Page | File | Content |
 |---|---|---|
 | About (home) | `index.html` | Bio, research interests, current research, news |
-| Publications | `publications.html` | Peer-reviewed articles and manuscripts in preparation |
+| Publications | `publications.html` | Peer-reviewed articles and preprints |
 | Talks | `talks.html` | Conference presentations |
 | Projects | `projects.html` | Project list, most recent first (title, dates, one-line summary, cover image) |
 | Project details | `projects/*.html` | One page per project: background, key findings, significance, methods, related outputs |
@@ -31,7 +31,7 @@ Open `index.html` in any web browser. All links are relative, so navigation work
 
 1. In this repository on GitHub, open the file you want to change and click the ✏️ (**Edit this file**) button.
    - **News / bio** → `index.html`: copy an existing `<li>…</li>` inside `<ul class="news">` and edit the date and text.
-   - **New publication** → `publications.html`: copy an `<li>…</li>` inside `<ol class="pubs">` and edit authors, title, and journal. When a manuscript is published, move it from "Manuscripts in Preparation" to "Peer-Reviewed Journal Articles".
+   - **New publication** → `publications.html`: copy an `<li>…</li>` inside `<ol class="pubs">` and edit authors, title, and journal. When a preprint is published in a journal, move it from "Preprints" to "Peer-Reviewed Journal Articles".
    - **New talk** → `talks.html`. **Education / skills** → `cv.html`.
    - **New project** → copy an `<article class="pf-item">…</article>` block in `projects.html`, then duplicate any page in `projects/` and update its content and file name.
 2. The sidebar (photo, email, Google Scholar, ORCID) is repeated on every page, so update it in each HTML file.
